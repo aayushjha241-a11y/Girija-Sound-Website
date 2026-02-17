@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Girija Sound</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">Girija Sound</div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Premium Sound & Lighting for Events 🎧✨</h1>
+        <p>Weddings, parties, DJ nights, stage setups — clean setup, loud output, on-time delivery.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Get Quote</a>
+          <a class="btn ghost" href="#services">See Services</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Quick Highlights</h3>
+        <ul>
+          <li>✅ Professional setup</li>
+          <li>✅ Clean wiring & safety</li>
+          <li>✅ Powerful bass + clarity</li>
+          <li>✅ Available for all event sizes</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="box">DJ Sound Setup</div>
+        <div class="box">Wedding Sound</div>
+        <div class="box">Lighting & Effects</div>
+        <div class="box">Stage & Mic Setup</div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <h2>Work Samples</h2>
+      <p class="muted">Add your event photos here later (fast loading + clean layout).</p>
+      <div class="grid">
+        <div class="box placeholder">Photo 1</div>
+        <div class="box placeholder">Photo 2</div>
+        <div class="box placeholder">Photo 3</div>
+        <div class="box placeholder">Photo 4</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div class="box">
+          <p><b>Phone:</b> +91-XXXXXXXXXX</p>
+          <p><b>Location:</b> Your City</p>
+          <p><b>WhatsApp:</b> Same number</p>
+          <p class="muted">Replace details with real ones.</p>
+        </div>
+
+        <form class="box" onsubmit="return false;">
+          <label>Name</label>
+          <input placeholder="Your name" />
+          <label>Message</label>
+          <textarea placeholder="Event date + place + requirement"></textarea>
+          <button class="btn full" onclick="alert('Demo form ✅ (Real form later)')">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="y"></span> Girija Sound • Built as a surprise gift 🎁
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
